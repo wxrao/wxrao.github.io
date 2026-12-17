@@ -14,8 +14,8 @@ I am looking for motivated **Ph.D. and Master students** interested in spatio-te
 - **Mobile and Distributed Computing** — Distributed data systems and intelligent services on mobile networks.
 
 ## News
-- **[2026.12]** Two Paper accepted at The Fifteenth International Conference on Learning Representations (ICLR 2027): *LUNA: Generalizable and Trustworthy State Estimation with Large Language Models* and *RISE: Enhancing Knowledge Graph Completion with Large Language Models via Rollback-Guided Influential Subgraphs*.
-- **[2026.10]** Paper accepted at IEEE Transactions on Parallel and Distributed Systems (TPDS): *E-MGN: Scalable Edge-centric Mesh Graph Network for Engineering Simulation* . [PDF](https://ieeexplore.ieee.org/abstract/document/11746138)
+- **[2026.12]** Two Paper accepted at The Fifteenth International Conference on Learning Representations (ICLR 2027): *LUNA: Generalizable and Trustworthy State Estimation with Large Language Models* and *RISE: Enhancing Knowledge Graph Completion with Large Language Models via Rollback-Guided Influential Subgraphs*. Congraduations to Tianlong Zhou and Shijie Luo!
+- **[2026.10]** Paper accepted at IEEE Transactions on Parallel and Distributed Systems (TPDS): *E-MGN: Scalable Edge-centric Mesh Graph Network for Engineering Simulation* . [PDF](https://ieeexplore.ieee.org/abstract/document/11746138) Congraduations to Jiasheng Shi!
 - **[2019]** Paper *DeepLoc: Deep Neural Network-based Telco Outdoor Location Recovery* received the **Best Paper Award** at MobiQuitous 2019.
 - **[2017]** Paper *Topic Model-Based Road Network Inference from Massive Trajectories* received the **Best Paper Award** at IEEE MDM 2017.
 
